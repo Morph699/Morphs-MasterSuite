@@ -1,4 +1,4 @@
-<img width="2048" height="1152" alt="Mastersuite" src="https://github.com/user-attachments/assets/15bce3d7-af90-435d-b031-1f4e4057d80e" />
+<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/3622efa5-b015-4526-99e2-c98c818f236a" />
 
 # Morphs MasterSuite
 ### Unified Independent Command Hub & Multi-Utility Workstation
