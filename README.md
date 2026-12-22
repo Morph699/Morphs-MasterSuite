@@ -1,41 +1,126 @@
-<img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/3622efa5-b015-4526-99e2-c98c818f236a" />
+<img width="832" height="1248" alt="image" src="https://github.com/user-attachments/assets/48efff7c-0216-4040-ac05-cce071162806" />
 
-# Morphs MasterSuite
-### Unified Independent Command Hub & Multi-Utility Workstation
+### Morphs MasterSuite (Web / Mobile Workstation — Public Consumer Edition)
 
-**Morphs MasterSuite** is an all-in-one, air-gapped command hub and application supervisor designed to unify the entire Morphs Creations software ecosystem into a single, high-performance interface. Engineered from the ground up with zero tracking, zero cloud dependencies, and zero background bloat, MasterSuite delivers immediate, decentralized access to specialized forensic, diagnostic, creative, security, and developer utilities across both desktop and mobile environments.
+---
+
+**Morphs MasterSuite (v2.15 Public Edition)** is an air-gapped, zero-telemetry mobile workstation hub engineered to consolidate 21 dedicated native utilities and creation studios into a single, high-performance command center. Designed specifically for modern mobile browsers, MasterSuite operates as an in-memory operating shell that eliminates app bloat, storage clutter, and background resource drain.
+
+By running entirely on top of a **client-side IndexedDB storage vault**, MasterSuite allows users to import single-file `.html` utility releases directly into device storage. Once imported, each tool launches instantly into an isolated RAM sandbox (`iframe.srcdoc`) with zero network roundtrips, zero external dependencies, and complete hardware feature delegation.
 
 ---
 
 ### Key Architectural Pillars
 
-* **True Air-Gapped Privacy & Zero Telemetry:** Every offline utility operates strictly in local memory (RAM) or native processes. No analytics, tracking beacons, external server handshakes, or cloud storage requirements.
-* **Multi-Process Architecture & Window Sandboxing:** Each desktop utility launches in its own isolated Win32/WinForms process. Heavy operations, system repairs, or rendering passes run independently without blocking the central hub, preserving dedicated window geometries, multi-monitor layouts, and individual hardware acceleration.
-* **Automatic Privilege Separation (UAC Shield):** Administrative tools (such as Windows SysRescue and Win Toolbox) automatically invoke elevated privileges (`RunAs`) for deep operating system repairs, while creative and security tools execute unprivileged in safe user-mode space.
-* **High-DPI Awareness & Native Rendering:** Built with native Win32 Per-Monitor DPI awareness and custom-rendered typographic engines to ensure razor-sharp visuals on 4K, ultrawide, and high-density mobile screens without blurriness or layout distortion.
-* **Unified 10-Theme Palette System:** Implements the complete WCAG AAA high-contrast design matrix (Nordic Frost, OLED Stealth Dark, Soft Slate, Matrix Green, Dracula Purple, Blood Matrix, Sunset Amber, Cyber Yellow, Cyberpunk Pink, and Solarized Ocean) alongside dynamic typographic scaling.
+* **Public Distribution Hardening:** Distraction-free suite focused strictly on end-user utilities, multimedia creation, and device diagnostics.
+* **In-Memory Vault & Sandbox Execution:** Powered by IndexedDB (`MorphsMasterSuiteDB`, store: `installed_tools`). Stored utilities execute in an isolated RAM sandbox with delegated access to device sensors, cameras, microphones, and Web Audio DSP nodes.
+* **Smart Auto-Launch & Zero Blue-Screen Architecture:** Intelligently boots into the previously used utility or the first available installed tool. If the vault is empty, it displays a crisp, high-contrast setup cover card to eliminate blank or blue viewports on first boot.
+* **Android SAF Picker Bypass:** Employs an unrestricted file picker declaring `accept="*/*"` that bypasses Android 13/14+ Google Photo Picker hangs and Storage Access Framework (SAF) directory stalls.
+* **11-Theme Accessibility Vault & Dynamic Mixer:** Features 10 pre-calibrated WCAG AAA accessibility palettes (including Soft Slate, Dark Stealth, Nordic Frost, Dracula, Matrix Green, and Cyber Yellow) plus **Slot #11 — The Morphs Dynamic Theme Mixer**, enabling real-time RGB palette blending with automatic $4.5:1$ text contrast guards.
+* **Hardware Notch Shield (52px):** A dedicated hardware-safe buffer that adds a top 52px hazard-striped zone (`body.deadzone-active`), ensuring camera punch-holes and curved displays never obscure workspace controls or tool headers.
+* **Morphs Fullscreen Engine v2.10:** Edge-to-edge viewport immersion featuring floating exit pills, vendor-prefixed Fullscreen API bridging, and hardware Android back-button (`popstate`) interception.
+* **Pure-RAM Bare-Metal Reset:** Performs a complete in-memory factory reset—purging volatile arrays, IndexedDB databases, and localStorage cache without triggering prohibited page reloads.
 
 ---
 
-### Ecosystem Rosters
+### Complete 21-Tool Public Catalog
 
-#### 🖥️ Windows Desktop Workstation (10-Tool Native Roster)
-1. **Morphs Win Toolbox:** A 17-category administrative workstation featuring 40 in-memory silent OS repairs, registry debloating, magic-byte binary validation, and automated maintenance engines.
-2. **Morphs Win SysRescue:** Advanced operating system diagnostic station featuring automated CBS/Minidump crash log analysis, theme-shielded DISM/SFC restorations, offline WSUS update management, and a 3-step WinRE environment builder.
-3. **Morphs DevToolkit:** Developer workbench integrating a live RegEx testing harness, lenient HTML5/XML/JSON/SQL code formatters, JWT token decoders, selection-aware case transformers, and a cryptographic hash engine.
-4. **Morphs DataVault:** Offline, air-gapped credential vault powered by PBKDF2-SHA256 (310,000 derivation rounds) and authenticated AES-256 encryption with automated inactivity and minimize-locking sentries.
-5. **Morphs FocusFlow Studio:** Procedural focus and soundscape laboratory driven by 8 real-time DSP mathematical audio synthesizers, customizable Pomodoro steppers, live audio visualizers, and digital vector HUD clocks.
-6. **Morphs Image Gen:** Neural image diffusion studio featuring custom API routing, bicubic upscaling, dual-model comparison canvases, and meme compositing.
-7. **Morphs SteganoShield:** Military-grade steganography carrier engine utilizing the proprietary 37-byte STG1 binary envelope, Mulberry32 PRNG pixel shuffling, and anti-steganalysis noise dithering.
-8. **Morphs AssetForge & Icon Master:** High-precision graphics workshop with 3D Euclidean chroma-key knockout, vector SVG compound path tracing, and multi-resolution 7-frame `.ico` binary generation.
-9. **Morphs 3DCube Studio:** Interactive 3D kinetic spatial simulation powered by WebGL shader lighting and dynamic physics modeling.
-10. **Morphs Luminal Roll:** Fast-paced kinetic fog-rush 3D physics runner featuring procedural environment generation, momentum dynamics, and ambient audio composition.
+1. **Morphs Android Doctor (📱)**  
+   *Hardware Diagnostics & Stress Lab*  
+   3-room hardware diagnostic bench featuring 8 quick checks, 13 expanded laboratory audits (touch digitizer matrices, ghost touch traps, multi-touch sentries, dB acoustic studio, camera hardware), and forensic WebGL thermal and 3D GPU stress tests.
+
+2. **Morphs Asset Forge & Icon Master (🔮)**  
+   *Graphics & Vector Synthesis*  
+   Euclidean 3D chroma knockout engine with feathering controls, 7-frame multi-resolution `.ico` binary compiler (16px to 256px), SVG compound vector path tracer, and local asset storage.
+
+3. **Morphs CalcPad (🧮)**  
+   *Scientific Surface & Stealth Note Vault*  
+   Dual-surface scientific calculator with multi-item calculation tape, coupled with a PIN-activated, zero-knowledge encrypted stealth vault (PBKDF2-SHA256 with 310,000 rounds + AES-256-GCM) for private markdown notes and live checklists.
+
+4. **Morphs Chronos (⏱️)**  
+   *Tactical Time & Habit Engine*  
+   Air-gapped interval management suite featuring oversized touch targets, tactical SVG progress rings, 84-day habit streak matrices, Web Audio procedural alarms (with shake-to-wake / math challenge dismissals), and sub-millisecond lap timers.
+
+5. **Morphs CodePad (📝)**  
+   *Developer Assembler & Scratchpad*  
+   Multi-block code assembler and continuous script merger designed for multi-part LLM code recombination, developer scratchpad workflows, and zero-lag text manipulation.
+
+6. **Morphs DataVault (🛡️)**  
+   *Air-Gapped Credential Safe*  
+   Client-side encrypted credential and identity vault utilizing PBKDF2-SHA256 (310,000 rounds) and AES-256-GCM encryption in a standardized `MVAULT-V1` JSON envelope, featuring auto-lock inactivity sentries and procedural QR code rendering.
+
+7. **Morphs DupeSweep (🧹)**  
+   *Perceptual Image Deduplicator*  
+   Privacy-first image deduplication engine powered by perceptual 64-bit dHash algorithms, low-resolution filtering, smart auto-keep logic, split-volume Zero-RAM ZIP repacking, and Termux local bridge streaming.
+
+8. **Morphs EXIF-Zero (🧼)**  
+   *Forensic Metadata Stripper*  
+   Zero-dependency client-side metadata purging and forensic sanitization workstation. Strips EXIF/IPTC/XMP chunks, converts formats (JPEG/WebP/PNG), applies Target-KB compression squish, and visualizes privacy risk radar scores.
+
+9. **Morphs FieldKit (📐)**  
+   *Precision Workshop Instruments*  
+   Air-gapped tactile instrument containing a 2-axis spirit level with zero-calibration tare, high-contrast tactical screen light, edge-flush top-down caliper with bank-card calibration, hardened camera LED torch, and trade fraction converters.
+
+10. **Morphs FileRenamer (🏷️)**  
+    *Batch File Renaming Studio*  
+    Device-local batch file renaming engine supporting 12 procedural rule types (regex replacement, prefixes/suffixes, numbering, case conversion, date stamps), folder flattening, live diff previews, and direct Zero-RAM ZIP re-exports.
+
+11. **Morphs FocusFlow Studio (🎧)**  
+    *Procedural Audio & Productivity HUD*  
+    Productivity environment driven by 8 mathematical procedural audio DSP synthesizers (alpha binaural, brownian noise, rainfall, thunderstorm, cosmic drone, crickets, fan, stream), a 4-stage Pomodoro stepper, and vector 7-segment clock HUDs.
+
+12. **Morphs Glitch & ASCII Lab (👾)**  
+    *Visual Glitch & Text Mangler*  
+    Retro image processing and typography distortion laboratory featuring RGB channel shift, VHS tracking tears, CRT scanlines, pixel sorting, 8-dot Unicode Braille converters, 11 Unicode font styles, and a 3-band Zalgo text engine.
+
+13. **Morphs Image Gen (🎨)**  
+    *Neural Diffusion Studio*  
+    Neural diffusion workspace with custom API key bypass architecture, 16×16 rate-limit interceptors, subject-guided Image-to-Image transformations, corner watermark inpainting, and an integrated Meme Studio.
+
+14. **Morphs Item Identifier (🔍)**  
+    *Visual AI Recognition Studio*  
+    Camera-driven visual recognition suite featuring 1.0x–8.0x hardware digital zoom, low-bandwidth network payload optimization, Pantone 5-swatch palette analysis, and an IMDb entertainment metadata bridge.
+
+15. **Morphs MixForge Studio (🎛️)**  
+    *Dual-Deck Mobile DJ Console*  
+    Offline mobile DJ console featuring twin scratch-sensitive turntables, an 8-pad responsive soundboard, 8 procedural ambient beds with automated bass ducking, and real-time MP3 mixdown recording.
+
+16. **Morphs Motion Studio (🌊)**  
+    *4D Parallax & Depth Compositor*  
+    Kinetic 5-plane 4D parallax depth stage operating on 1000px CSS perspective. Features dual-plane subject separation, device gyroscope sway, 32 floating atmospheric particles, and 10s looping video export.
+
+17. **Morphs NetPulse (🌐)**  
+    *Network & Telemetry Radar*  
+    Air-gapped network diagnostics suite offering an always-unlocked 4-second live heartbeat monitor, 0–1000 Mbps bandwidth gauge, radio signal strips, 32-port scanner, WebRTC STUN privacy leak detection, and CIDR subnet calculators.
+
+18. **Morphs PhotoSort (🗂️)**  
+    *High-Performance Photo Triage*  
+    Air-gapped photo organization workstation with non-blocking IndexedDB session caching, BlazeFace/COCO-SSD local machine-vision people filtering, bottom-sheet category pickers, and Zero-RAM ZIP packing.
+
+19. **Morphs Signal Matrix (📡)**  
+    *EMF & Ultrasonic Spectrogram*  
+    Hardware sensor instrument combining a tri-axis EMF magnetometer (0–160 µT gauge with audio Geiger feedback), an ultrasonic 1024-bin acoustic FFT radar for detecting high-frequency coil whine, and an AR camera viewfinder visualizer.
+
+20. **Morphs SteganoShield (🛡️)**  
+    *Carrier Steganography Armor*  
+    Military-grade image carrier steganography utilizing an STG1 37-byte RGB LSB envelope, PBKDF2/AES-256 payload encryption, Mulberry32 PRNG pixel shuffling, anti-steganalysis dithering, and difference heatmaps.
+
+21. **Morphs VidSquish (🗜️)**  
+    *Offline Video Compressor & Transcoder*  
+    Device-local video processing studio designed to shrink oversized clips to target file sizes (optimizing for WhatsApp, Discord, and email attachments) or transcode footage into animated GIFs and full-resolution uncompressed stills—operating 100% offline in client-side RAM.
 
 ---
 
-### Master Features & Utilities
+### Technical Specification Matrix
 
-* **Dual-Path Settings Persistence:** Automatically stores user preferences, window sizes, screen coordinates, custom paths, and active palettes in the local application directory, gracefully falling back to `%LOCALAPPDATA%` on restricted or read-only media.
-* **In-Memory Dynamic Vault Overrides (Mobile):** Allows users to import updated standalone HTML versions of any sub-tool directly into memory storage, hot-patching individual applications without reinstalling the Master APK.
-* **Hardware Dead-Zone Shield (Mobile):** A toggleable display buffer that drops interactive touch zones below camera cutouts, physical notches, or cracked top digitizer rows.
-* **Portable Quick-Launch Engine:** A zero-dependency Gothic startup sequence utilizing dynamic memory-loaded typography and sinusoidal pulsing to guarantee instant, flicker-free launches across all systems.
+| Metric / Dimension | Specification Standard |
+| :--- | :--- |
+| **Delivery Target** | `MasterSuite_updated.html` (Single Contiguous HTML Document) |
+| **Mobile Runtime Target** | Single-File HTML5 / PWA / Android WebView (Web2APK, Hermit, AppCreator24) |
+| **Active Tool Count** | Exactly 21 Applications |
+| **Storage Architecture** | IndexedDB (`MorphsMasterSuiteDB`, store: `installed_tools`) |
+| **Execution Sandboxing** | RAM Isolated `iframe.srcdoc` with Full Hardware Feature Delegation |
+| **Comment Standards** | Strict AppCreator24 `//`-Only Syntax (Zero `/* ... */` comment tokens in `<script>`) |
+| **Palette Engine** | 10 Token-Mapped WCAG Presets + Slot #11 Morphs Dynamic Theme Mixer |
+| **Hardware Buffer** | 52px Notch Safe-Zone Buffer (`body.deadzone-active`) |
+| **Privacy Baseline** | Zero analytics, zero external network calls, dynamic ASCII byte-array contact obfuscation |
