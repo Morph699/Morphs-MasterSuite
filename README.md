@@ -12,8 +12,6 @@ Load the Utilities: Click the second dropdown menu and select all the required H
 
 All the tools will now load into the workspace.
 
-Activate Your License: Click Activate to purchase a license or enter your existing product key—this single activation unlocks all the tools at once. 
-
 Why Use the Browser Edition? Running Morphs MasterSuite runs directly in your browser giving you full folder-mode access, allowing you to load and process entire directories at once. (In contrast, the standalone APK version only supports loading single files or .zip archives.)
 
 **Morphs MasterSuite (v2.15 Public Edition)** is an air-gapped, zero-telemetry mobile workstation hub engineered to consolidate 21 dedicated native utilities and creation studios into a single, high-performance command center. Designed specifically for modern mobile browsers, MasterSuite operates as an in-memory operating shell that eliminates app bloat, storage clutter, and background resource drain.
